@@ -1,0 +1,38 @@
+:root{
+    --theme-black: #000000;
+    --theme-white: #ffffff;
+    --font:"";
+    --bg:rgba(218, 138, 77, 0.6);
+
+}
+
+body{
+    background:var(--bg) ;
+}
+
+
+.nav-hamburger-wrapper{
+    height: max-content;
+    width: max-content;
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    border: 1px solid var(--theme-black);
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    margin: 1rem;
+    corner-shape: round;
+    align-content: center;
+    justify-content: center;
+}
+
+.nav-hamburger1,
+.nav-hamburger2,
+.nav-hamburger3{
+    border: none;
+    background: #000;
+    border-radius: 1px;
+    height: 3px;
+}
+
